@@ -41,6 +41,7 @@
       <p>Un universo narrativo horror sviluppato in Unreal Engine 5, tra atmosfera e interazione.</p>
       <p>An atmospheric survival-horror experience built with Unreal Engine 5.</p>
       <p><i>Private development · Sviluppo privato</i></p>
+      <a href="https://github.com/Somnethra-studios">Explore Somnethra Studios</a>
     </td>
     <td width="33%" valign="top">
       <h3>🛡️ BellaCrypt Core</h3>
@@ -53,10 +54,22 @@
   </tr>
 </table>
 
+### 🎮 Somnethra Studios | Game development
+
+<div align="center">
+
+[![Somnethra Studios](https://img.shields.io/badge/GitHub-Somnethra%20Studios-7963EF?style=for-the-badge&logo=github)](https://github.com/Somnethra-studios)
+
+</div>
+
+🇮🇹 Somnethra Studios è la nuova organizzazione GitHub dedicata allo sviluppo collaborativo di Somnethra, un progetto indipendente di survival horror narrativo. Il repository di sviluppo rimane privato.
+
+🇬🇧 Somnethra Studios is the new GitHub organization dedicated to collaborative development of Somnethra, an independent narrative survival-horror project. Its development repository remains private.
+
 ### 🧩 Currently building | Su cosa sto lavorando
 
 - **Mondelory** — esperienza social, interfacce responsive, condivisione dei contenuti e controlli sulla privacy.
-- **Somnethra** — gameplay, movimento dei personaggi, atmosfera e sistemi narrativi in Unreal Engine.
+- **[Somnethra Studios](https://github.com/Somnethra-studios)** — gameplay, movimento dei personaggi, atmosfera e sistemi narrativi in Unreal Engine.
 - **BellaCrypt Core** — prototipi, test riproducibili e separazione tra ricerca crittografica sperimentale e sicurezza basata su standard consolidati.
 
 <sub>These are active projects and research efforts, not claims of completed or audited products.</sub>
