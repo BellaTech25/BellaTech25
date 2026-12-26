@@ -36,6 +36,7 @@
 </td>
 <td width="50%" valign="top">
 <h3>🌐 Mondelory</h3>
+<img src="assets/mondelory-banner.svg" alt="MONDELORY" width="100%"/>
 <p><img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-7963EF" alt="In development"/></p>
 <p><b>Social &amp; digital sharing</b></p>
 <p>Piattaforma social orientata alla privacy, alla condivisione e alla semplicità.</p>
@@ -46,6 +47,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>🌘 SOMNETHRA</h3>
+<img src="assets/somnethra-banner.svg" alt="SOMNETHRA" width="100%"/>
 <p><img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-7963EF" alt="In development"/></p>
 <p><b>Narrative survival horror · Unreal Engine 5</b></p>
 <p>Un progetto horror indipendente tra atmosfera, narrazione e interazione.</p>
@@ -55,6 +57,7 @@
 </td>
 <td width="50%" valign="top">
 <h3>🛡️ BellaCrypt Core</h3>
+<img src="assets/bellacrypt-banner.svg" alt="BellaCrypt Core" width="100%"/>
 <p><img src="https://img.shields.io/badge/STATUS-EXPERIMENTAL-12AFC3" alt="Experimental"/></p>
 <p><b>Cryptographic R&amp;D · Rust</b></p>
 <p>Ricerca sperimentale su architetture crittografiche e sicurezza.</p>
