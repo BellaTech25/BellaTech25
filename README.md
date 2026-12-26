@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/bellatech-banner.svg" alt="BellaTech — Build. Secure. Imagine." width="100%" />
+  <img src="assets/bellatech-banner.png" alt="BellaTech — Build. Secure. Imagine." width="100%" />
 </p>
 
 <div align="center">
