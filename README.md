@@ -28,7 +28,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>⚡ BellaTech Benchmark</h3>
-<a href="https://github.com/BellaTech25/BellaTech-Benchmark"><img src="https://raw.githubusercontent.com/BellaTech25/BellaTech-Benchmark/main/assets/banner.svg" alt="BellaTech Benchmark" width="100%"/></a>
+<a href="https://github.com/BellaTech25/BellaTech-Benchmark"><img src="https://raw.githubusercontent.com/BellaTech25/BellaTech-Benchmark/main/assets/banner.png" alt="BellaTech Benchmark" width="100%"/></a>
 <p><img src="https://img.shields.io/github/v/release/BellaTech25/BellaTech-Benchmark?include_prereleases&amp;label=Public%20Alpha&amp;color=ff842c" alt="Release"/></p>
 <p>Benchmark nativo in Rust, diagnostica CPU, RAM e GPU, BellaScore e classifiche cloud.</p>
 <p>Native Rust benchmarking, hardware inspection and cloud leaderboards.</p>
