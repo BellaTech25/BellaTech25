@@ -4,7 +4,7 @@
 
 <div align="center">
 
-### Building the future, one line of code at a time.
+### Independent software engineering & digital product development
 
 **Independent developer · Full-stack software · Security research · AI-assisted engineering · Game development**
 
@@ -25,33 +25,43 @@
 ### 🚀 Featured projects | Progetti in evidenza
 
 <table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🌐 Mondelory</h3>
-      <img alt="Active development" src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-6E61EA?style=flat-square" />
-      <p><b>Social &amp; digital sharing</b></p>
-      <p>Una piattaforma social pensata per condivisione, privacy e un'esperienza utente fluida.</p>
-      <p>A social experience focused on digital sharing, privacy-aware design and usability.</p>
-      <a href="https://mondelory.com">Explore Mondelory</a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🌘 Somnethra</h3>
-      <img alt="Active development" src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-6E61EA?style=flat-square" />
-      <p><b>Narrative survival horror</b></p>
-      <p>Un universo narrativo horror sviluppato in Unreal Engine 5, tra atmosfera e interazione.</p>
-      <p>An atmospheric survival-horror experience built with Unreal Engine 5.</p>
-      <p><i>Private development · Sviluppo privato</i></p>
-      <a href="https://github.com/Somnethra-studios">Explore Somnethra Studios</a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🛡️ BellaCrypt Core</h3>
-      <img alt="Experimental research" src="https://img.shields.io/badge/STATUS-EXPERIMENTAL-12AFC3?style=flat-square" />
-      <p><b>Applied security &amp; cryptographic R&amp;D</b></p>
-      <p>Ricerca su primitive crittografiche sperimentali e architetture di difesa adattiva.</p>
-      <p>Experimental cryptographic research alongside adaptive security engineering.</p>
-      <p><i>Research only: original algorithms are not validated for production security.</i></p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<h3>⚡ BellaTech Benchmark</h3>
+<a href="https://github.com/BellaTech25/BellaTech-Benchmark"><img src="https://raw.githubusercontent.com/BellaTech25/BellaTech-Benchmark/main/assets/banner.svg" alt="BellaTech Benchmark" width="100%"/></a>
+<p><img src="https://img.shields.io/github/v/release/BellaTech25/BellaTech-Benchmark?include_prereleases&amp;label=Public%20Alpha&amp;color=ff842c" alt="Release"/></p>
+<p>Benchmark nativo in Rust, diagnostica CPU, RAM e GPU, BellaScore e classifiche cloud.</p>
+<p>Native Rust benchmarking, hardware inspection and cloud leaderboards.</p>
+<a href="https://github.com/BellaTech25/BellaTech-Benchmark">Source code</a> · <a href="https://github.com/BellaTech25/BellaTech-Benchmark/releases">Downloads</a>
+</td>
+<td width="50%" valign="top">
+<h3>🌐 Mondelory</h3>
+<p><img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-7963EF" alt="In development"/></p>
+<p><b>Social &amp; digital sharing</b></p>
+<p>Piattaforma social orientata alla privacy, alla condivisione e alla semplicità.</p>
+<p>A social platform focused on privacy-aware design and usability.</p>
+<a href="https://mondelory.com">Explore Mondelory</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🌘 SOMNETHRA</h3>
+<p><img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-7963EF" alt="In development"/></p>
+<p><b>Narrative survival horror · Unreal Engine 5</b></p>
+<p>Un progetto horror indipendente tra atmosfera, narrazione e interazione.</p>
+<p>An independent atmospheric narrative survival-horror experience.</p>
+<a href="https://somnethra.it">Official website</a> · <a href="https://github.com/Somnethra-studios">Studios</a>
+<p><i>Private development repository.</i></p>
+</td>
+<td width="50%" valign="top">
+<h3>🛡️ BellaCrypt Core</h3>
+<p><img src="https://img.shields.io/badge/STATUS-EXPERIMENTAL-12AFC3" alt="Experimental"/></p>
+<p><b>Cryptographic R&amp;D · Rust</b></p>
+<p>Ricerca sperimentale su architetture crittografiche e sicurezza.</p>
+<p>Experimental cryptographic research and security engineering.</p>
+<p><i>Research only: original algorithms are not validated for production security.</i></p>
+</td>
+</tr>
 </table>
 
 ### 🎮 Somnethra Studios | Game development
@@ -68,11 +78,18 @@
 
 ### 🧩 Currently building | Su cosa sto lavorando
 
+- **[BellaTech Benchmark](https://github.com/BellaTech25/BellaTech-Benchmark)** — native performance testing, hardware diagnostics and cloud infrastructure.
 - **Mondelory** — esperienza social, interfacce responsive, condivisione dei contenuti e controlli sulla privacy.
 - **[Somnethra Studios](https://github.com/Somnethra-studios)** — gameplay, movimento dei personaggi, atmosfera e sistemi narrativi in Unreal Engine.
 - **BellaCrypt Core** — prototipi, test riproducibili e separazione tra ricerca crittografica sperimentale e sicurezza basata su standard consolidati.
 
 <sub>These are active projects and research efforts, not claims of completed or audited products.</sub>
+
+### 🤖 AI-assisted engineering | Ingegneria assistita dall'IA
+
+🇮🇹 Integro strumenti di IA nel ciclo di sviluppo: progettazione, prototipazione, revisione del codice, test e documentazione, mantenendo la responsabilità delle decisioni tecniche.
+
+🇬🇧 I integrate AI tools into software design, prototyping, code review, testing and documentation, while retaining responsibility for technical decisions.
 
 ### ⚡ Technology stack | Tecnologie
 
