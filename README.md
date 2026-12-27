@@ -8,9 +8,9 @@
 
 **Independent developer · Full-stack software · Security research · AI-assisted engineering · Game development**
 
-[![Website](https://img.shields.io/badge/BellaTech-Web-1CBFEA?style=for-the-badge)](https://bellatechweb.it)
-[![Mondelory](https://img.shields.io/badge/Discover-Mondelory-7963EF?style=for-the-badge)](https://mondelory.com)
-[![GitHub](https://img.shields.io/badge/GitHub-BellaTech25-18233C?style=for-the-badge&logo=github)](https://github.com/BellaTech25)
+[![Website](assets/badges/website.svg)](https://bellatechweb.it)
+[![Mondelory](assets/badges/mondelory.svg)](https://mondelory.com)
+[![GitHub](assets/badges/github-profile.svg)](https://github.com/BellaTech25)
 
 </div>
 
@@ -28,8 +28,8 @@
 <tr>
 <td width="50%" valign="top">
 <h3>⚡ BellaTech Benchmark</h3>
-<a href="https://github.com/BellaTech25/BellaTech-Benchmark"><img src="https://raw.githubusercontent.com/BellaTech25/BellaTech-Benchmark/main/assets/banner.png" alt="BellaTech Benchmark" width="100%"/></a>
-<p><img src="https://img.shields.io/github/v/release/BellaTech25/BellaTech-Benchmark?include_prereleases&amp;label=Public%20Alpha&amp;color=ff842c" alt="Release"/></p>
+<a href="https://github.com/BellaTech25/BellaTech-Benchmark"><img src="assets/benchmark-banner.png" alt="BellaTech Benchmark" width="100%"/></a>
+<p><img src="assets/badges/benchmark-alpha.svg" alt="Public Alpha"/></p>
 <p>Benchmark nativo in Rust, diagnostica CPU, RAM e GPU, BellaScore e classifiche cloud.</p>
 <p>Native Rust benchmarking, hardware inspection and cloud leaderboards.</p>
 <a href="https://github.com/BellaTech25/BellaTech-Benchmark">Source code</a> · <a href="https://github.com/BellaTech25/BellaTech-Benchmark/releases">Downloads</a>
@@ -37,7 +37,7 @@
 <td width="50%" valign="top">
 <h3>🌐 Mondelory</h3>
 <img src="assets/mondelory-banner.webp" alt="MONDELORY" width="100%"/>
-<p><img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-7963EF" alt="In development"/></p>
+<p><img src="assets/badges/development.svg" alt="In development"/></p>
 <p><b>Social &amp; digital sharing</b></p>
 <p>Piattaforma social orientata alla privacy, alla condivisione e alla semplicità.</p>
 <p>A social platform focused on privacy-aware design and usability.</p>
@@ -48,7 +48,7 @@
 <td width="50%" valign="top">
 <h3>🌘 SOMNETHRA</h3>
 <img src="assets/somnethra-cinematic-banner.jpg" alt="SOMNETHRA" width="100%"/>
-<p><img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-7963EF" alt="In development"/></p>
+<p><img src="assets/badges/development.svg" alt="In development"/></p>
 <p><b>Narrative survival horror · Unreal Engine 5</b></p>
 <p>Un progetto horror indipendente tra atmosfera, narrazione e interazione.</p>
 <p>An independent atmospheric narrative survival-horror experience.</p>
@@ -58,7 +58,7 @@
 <td width="50%" valign="top">
 <h3>🛡️ BellaCrypt Core</h3>
 <img src="assets/bellacrypt-banner.webp" alt="BellaCrypt Core" width="100%"/>
-<p><img src="https://img.shields.io/badge/STATUS-EXPERIMENTAL-12AFC3" alt="Experimental"/></p>
+<p><img src="assets/badges/experimental.svg" alt="Experimental"/></p>
 <p><b>Cryptographic R&amp;D · Rust</b></p>
 <p>Ricerca sperimentale su architetture crittografiche e sicurezza.</p>
 <p>Experimental cryptographic research and security engineering.</p>
@@ -71,7 +71,7 @@
 
 <div align="center">
 
-[![Somnethra Studios](https://img.shields.io/badge/GitHub-Somnethra%20Studios-7963EF?style=for-the-badge&logo=github)](https://github.com/Somnethra-studios)
+[![Somnethra Studios](assets/badges/somnethra-studios.svg)](https://github.com/Somnethra-studios)
 
 </div>
 
@@ -98,35 +98,30 @@
 
 **Software & web**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![Rust](https://img.shields.io/badge/Rust-171717?style=flat-square&logo=rust)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![TypeScript](assets/badges/typescript.svg)
+![JavaScript](assets/badges/javascript.svg)
+![React](assets/badges/react.svg)
+![Rust](assets/badges/rust.svg)
+![Git](assets/badges/git.svg)
 
 **Platforms & creative tools**
 
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Cloudflare](assets/badges/cloudflare.svg)
+![Unreal Engine](assets/badges/unreal-engine.svg)
+![Blender](assets/badges/blender.svg)
+![GitHub](assets/badges/github.svg)
 
 ### 📈 GitHub activity | Attività
 
 <div align="center">
   <a href="https://github.com/BellaTech25">
-    <img src="https://streak-stats.demolab.com?user=BellaTech25&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=8574FB&amp;fire=4DD7FF&amp;currStreakLabel=6DD9FF" alt="BellaTech25 GitHub contribution streak statistics" width="520" />
-  </a>
-  <br />
-  <a href="https://github.com/BellaTech25?tab=followers">
-    <img alt="GitHub followers" src="https://img.shields.io/github/followers/BellaTech25?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=7063E8" />
-  </a>
-  <a href="https://github.com/BellaTech25/BellaTech25/commits/main">
-    <img alt="Last profile update" src="https://img.shields.io/github/last-commit/BellaTech25/BellaTech25?style=for-the-badge&amp;label=Profile%20updated&amp;color=18ACC4" />
+    <img src="assets/activity/github-activity.svg" alt="BellaTech GitHub activity: API-visible contributions, streaks, followers and public repositories" width="760" />
   </a>
 </div>
 
-<sub>Statistics update through external public-data services and may occasionally be unavailable. Private repositories and their source code are not published here. The native GitHub contribution graph remains on this profile.</sub>
+<sub>Updated daily by the BellaTech Activity Engine using GitHub Actions and the GitHub API. Contribution counts and streaks reflect activity visible to the workflow token and may differ from GitHub's native profile graph, particularly for private repositories. No additional private repository access is requested.</sub>
+
+[GitHub contribution overview](https://github.com/BellaTech25) · [Followers](https://github.com/BellaTech25?tab=followers) · [Profile updates](https://github.com/BellaTech25/BellaTech25/commits/main)
 
 ### 💭 Philosophy | Filosofia
 
